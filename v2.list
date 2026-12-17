@@ -446,6 +446,12 @@ claudestudio.com
 *.claudestudio.com
 claudeusercontent.com
 *.claudeusercontent.com
+clawd.bot
+*.clawd.bot
+clawdbot.com
+*.clawdbot.com
+clawdhub.com
+*.clawdhub.com
 clawhub.ai
 *.clawhub.ai
 clear.store
@@ -1661,6 +1667,8 @@ lmarena.ai
 lmstudio.ai
 *.lmstudio.ai
 *.loadbalancer.org
+lobster.bot
+*.lobster.bot
 lovable.dev
 *.lovable.dev
 lovart.ai
@@ -1760,6 +1768,10 @@ api-js.mixpanel.com
 *.api-js.mixpanel.com
 mktoresp.com
 *.mktoresp.com
+models.dev
+*.models.dev
+molt.bot
+*.molt.bot
 mongodb.com
 *.mongodb.com
 mongodb.org
